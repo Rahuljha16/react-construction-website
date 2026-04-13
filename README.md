@@ -1,16 +1,85 @@
-# React + Vite
+# 🏗️ Construction Website (React Project)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive construction company website built using **React.js** with an Antigravity-inspired design approach. Developed as a client project, this website delivers a clean UI, smooth user experience, and scalable component-based architecture.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Demo
 
-## React Compiler
+👉 (https://next-haus-builders.netlify.app/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📌 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* ⚛️ Built with React.js (component-based architecture)
+* ⚡ Modern Antigravity-inspired UI design
+* 📱 Fully responsive (mobile, tablet, desktop)
+* 🏗️ Construction services showcase
+* 🖼️ Project/gallery section
+* 📞 Contact form / section
+* 🚀 Fast deployment with Netlify
+
+---
+
+## 🛠️ Tech Stack
+
+* React.js
+* JavaScript (ES6+)
+* Tailwind CSS / Bootstrap (edit if applicable)
+* Netlify (Deployment)
+
+---
+
+## 📂 Project Structure
+
+```bash
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/ (if used)
+│   ├── assets/
+│   ├── App.js
+│   └── index.js
+├── package.json
+└── README.md
+```
+
+---
+
+
+
+## 🌍 Deployment
+
+This project is deployed using **Netlify**.
+
+To deploy your own version:
+
+1. Push your code to GitHub
+2. Connect your repository to Netlify
+3. Set build command: `npm run build`
+4. Set publish directory: `build/`
+
+---
+
+## 👤 Author
+
+* Developed by Rahul Kumar Jha
+* Client Project (Construction Industry)
+
+---
+
+## 📄 License
+
+This project is intended for portfolio and client demonstration purposes.
+
+---
+
+## 💡 Notes
+
+* Built using modern React practices
+* Clean and reusable components
+* Focused on performance and responsiveness
+* Real-world client project
+
+---
